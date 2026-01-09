@@ -14,7 +14,7 @@ const swaggerDefinition = {
 
 const options = {
   swaggerDefinition,
-  apis: ['./*.js'], // если аннотации в отдельных файлах роутов, либо пустой массив, если вы пишете OpenAPI полностью вручную
+  apis: ['./*.js'],
 };
 
 const swaggerSpec = swaggerJSDoc(options);
