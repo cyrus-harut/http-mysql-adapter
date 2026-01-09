@@ -36,7 +36,7 @@
     Эта команда покажет список всех запущенных контейнеров, например:
     ```
     CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS                                             NAMES
-b9aac076d485   http-mysql-adapter   "docker-entrypoint.s…"   4 minutes ago   Up 4 minutes   0.0.0.0:10386->10386/tcp, [::]:10386->10386/tcp   charming_buck
+    b9aac076d485   http-mysql-adapter   "docker-entrypoint.s…"   4 minutes ago   Up 4 minutes   0.0.0.0:10386->10386/tcp, [::]:10386->10386/tcp   charming_buck
     ```
 2. В терминале выполнить команду для остановки контейнера:
     ```bash
